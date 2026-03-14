@@ -1,0 +1,38 @@
+{
+  "name": "workingpaper-butler-marketplace",
+  "owner": {
+    "name": "KNOB-bot",
+    "email": "support@example.com"
+  },
+  "description": "工作论文管家插件市场 - 提供每日论文推荐、学术研究等功能",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "workingpaper-butler",
+      "source": {
+        "source": "github",
+        "repo": "KNOB-bot/workingpaper-butler"
+      },
+      "description": "工作论文管家 - 每日论文推荐、学术研究助手。基于NBER、arXiv、CrossRef等数据源自动推荐相关论文，支持论文分析、翻译、搜索。",
+      "version": "1.0.0",
+      "author": {
+        "name": "WorkingPaper Butler Team",
+        "email": "support@example.com"
+      },
+      "homepage": "https://github.com/KNOB-bot/workingpaper-butler",
+      "repository": "https://github.com/KNOB-bot/workingpaper-butler",
+      "license": "MIT",
+      "keywords": [
+        "working-paper",
+        "research",
+        "paper",
+        "NBER",
+        "arxiv",
+        "crossref",
+        "daily-recommend",
+        "academic"
+      ],
+      "category": "学术研究"
+    }
+  ]
+}
